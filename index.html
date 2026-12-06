@@ -345,6 +345,18 @@ footer a:hover{color:var(--gold)}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .7s var(--ease),transform .7s var(--ease)}
 .rv.in{opacity:1;transform:none}
 
+.proj{min-width:0}
+.proj>*{min-width:0}
+.panel{min-width:0}
+.ep{min-width:0}
+.ep .path{flex:1 1 auto;min-width:0}
+.hero-links a{word-break:break-word;min-width:0}
+@media (max-width:600px){
+  .ep{flex-wrap:wrap;row-gap:2px}
+  .ep .d{display:none}
+  .ep .path{white-space:normal;word-break:break-all}
+}
+
 /* ---------- responsive ---------- */
 @media (max-width:900px){
   .hero-grid{grid-template-columns:1fr;gap:34px}
@@ -938,4 +950,4 @@ footer a:hover{color:var(--gold)}
 })();
 </script>
 </body>
-      </html>
+  </html>
